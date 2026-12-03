@@ -1,6 +1,6 @@
 # Warranty Wallet
 
-**Source:** https://github.com/singharihant144-netizen/warranty-wallet
+
 
 **Standalone deployment:** Node 24 + React/TypeScript + SQLite on Render, with email/password accounts. See [DEPLOYMENT.md](DEPLOYMENT.md). The free Render blueprint uses temporary storage and warns users about resets.
 
