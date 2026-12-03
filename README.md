@@ -4,7 +4,7 @@
 
 **Standalone deployment:** Node 24 + React/TypeScript + SQLite on Render, with email/password accounts. See [DEPLOYMENT.md](DEPLOYMENT.md). The free Render blueprint uses temporary storage and warns users about resets.
 
-A college project by Arihant Singh. A personal home for purchase receipts, warranties and guarantees, inspired by the problem addressed by [WarrantyWallet.in](https://warrantywallet.in/). This is a fresh implementation with an original interface, no subscriptions and no product-count limits.
+A college project by kartavya Singh. A personal home for purchase receipts, warranties and guarantees, inspired by the problem addressed by [WarrantyWallet.in](https://warrantywallet.in/). This is a fresh implementation with an original interface, no subscriptions and no product-count limits.
 
 ## Application features
 
